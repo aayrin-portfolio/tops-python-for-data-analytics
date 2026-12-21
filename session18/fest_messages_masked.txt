@@ -1,0 +1,15 @@
+Registration 01: Aisha Khan, email aisha.khan@example.com, mobile XXXXXX3210, date 14/02/2026, ticket Rs 250.
+Registration 02: Rohan Patel, email rohan.patel@example.com, mobile XXXXXX6780, date 15/02/2026, ticket Rs 300.
+Registration 03: Meera Shah, email meera_shah@example.com, mobile XXXXXX2109, date 16/02/2026, ticket Rs 250.
+Registration 04: Kabir Mehta, email kabir.mehta@example.com, mobile XXXXXX1098, date 17/02/2026, ticket Rs 400.
+Registration 05: Sana Ali, email sana.ali@example.com, mobile XXXXXX4321, date 18/02/2026, ticket Rs 250.
+Registration 06: Dev Joshi, email dev-joshi@example.com, mobile XXXXXX6655, date 19/02/2026, ticket Rs 300.
+Registration 07: Nisha Rao, email nisha.rao@example.com, mobile XXXXXX5544, date 20/02/2026, ticket Rs 350.
+Registration 08: Arjun Desai, email arjun.desai@example.com, mobile XXXXXX4433, date 21/02/2026, ticket Rs 250.
+Registration 09: Tara Shah, email tara.shah@example.com, mobile XXXXXX3322, date 22/02/2026, ticket Rs 500.
+Registration 10: Zoya Khan, email zoya.khan@example.com, mobile XXXXXX2340, date 23/02/2026, ticket Rs 300.
+Registration 11: Neil Parmar, email neil.parmar@example.com, mobile XXXXXX3098, date 24/02/2026, ticket Rs 250.
+Registration 12: Isha Trivedi, email isha.trivedi@example.com, mobile XXXXXX2098, date 25/02/2026, ticket Rs 400.
+Registration 13: Om Shah, email om.shah@@example.com, mobile XXXXXX7890, date 26/02/2026, ticket Rs 250.
+Registration 14: Riya Patel, email riya.patel@example, mobile XXXXXX6789, date 27/02/2026, ticket Rs 300.
+Registration 15: Jay Mehta, email jay mehta at example.com, mobile XXXXXX3456, date 28/02/2026, ticket Rs 350.
