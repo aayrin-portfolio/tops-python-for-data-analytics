@@ -1,0 +1,9 @@
+During testing, I found a mistake in the original program's loyalty discount condition.
+
+The original code used >= 5, which applied a 10% discount even when the customer had exactly 5 previous
+orders.
+
+I corrected the condition to > 5, so the discount is applied only when previous orders are more than 5.
+
+After testing, the corrected program displayed the correct final amount of Rs 384 when previous orders
+were 5.
