@@ -1,0 +1,12 @@
+Create a Python 3 food delivery bill calculator.
+
+The program should:
+1. Accept food item names and their prices from the user.
+2. Calculate the itemised subtotal.
+3. Add 18% GST to the subtotal.
+4. Add a flat Rs 30 delivery fee.
+5. Ask the customer how many previous orders they have placed. If the customer has placed more than 5 previous orders, give a 10% loyalty discount on the subtotal.
+6. Display a properly formatted receipt showing each food item, its price, subtotal, GST, delivery fee, discount (if applicable), and final amount.
+7. Handle invalid inputs, negative prices, empty item names, and non-numeric order counts.
+
+Use Python 3 and beginner-friendly concepts.
