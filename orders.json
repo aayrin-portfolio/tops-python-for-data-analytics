@@ -1,0 +1,44 @@
+[
+    {
+        "order_id": 1,
+        "customer_name": "Ira",
+        "items": [
+            "Pizza",
+            "Burger",
+            "Pasta"
+        ],
+        "total_amount": 550.0,
+        "status": "Pending"
+    },
+    {
+        "order_id": 2,
+        "customer_name": "Riya",
+        "items": [
+            "Sandwich",
+            "Juice"
+        ],
+        "total_amount": 250.0,
+        "status": "Pending"
+    },
+    {
+        "order_id": 3,
+        "customer_name": "Ira",
+        "items": [
+            "Pizza",
+            "Burger",
+            "Pasta"
+        ],
+        "total_amount": 550.0,
+        "status": "Pending"
+    },
+    {
+        "order_id": 4,
+        "customer_name": "Riya",
+        "items": [
+            "Sandwich",
+            "Juice"
+        ],
+        "total_amount": 250.0,
+        "status": "Pending"
+    }
+]
