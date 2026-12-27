@@ -1,0 +1,12 @@
+[
+    {
+        "customer_name": "Aayra",
+        "items": [
+            "Pizza",
+            "Pasta",
+            "Burger"
+        ],
+        "total_amount": 550.0,
+        "order_status": "Delivered"
+    }
+]
